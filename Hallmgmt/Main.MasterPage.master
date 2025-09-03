@@ -1,0 +1,61 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Main.MasterPage.master.cs" Inherits="Main_MasterPage" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <link type="text/css" rel="stylesheet" href="apple-web-1/css/style.css"/>
+	<link rel="stylesheet" href="anjuman-web-1/css/font-awesome-4.7.0/css/font-awesome.min.css"/>
+</head>
+<body>
+    <header class="header">
+<div class="top">
+
+<div class="social">
+	<a href="#"><i class="fa fa-facebook-square fa-2x" aria-hidden="true"></i></a>
+	<a href="#"><i class="fa fa-twitter-square fa-2x" aria-hidden="true"></i></a>
+	<a href="#"><i class="fa fa-pinterest-square fa-2x" aria-hidden="true"></i></a>
+	<a href="#"><i class="fa fa-google-plus-square fa-2x" aria-hidden="true"></i></a>
+	<a href="#"><i class="fa fa-linkedin-square fa-2x" aria-hidden="true"></i></a>
+</div>
+<form method="post">
+</form>
+</div>
+
+</div>
+<div class="head">
+ <h1><font style="font-size:50px; color:black">Anjuman Community Hall Dharwad</font></h1>
+   
+
+</div>
+
+</header>
+
+<section class="slider">
+<div class="inner">
+<img src="Owner/apple-web-1/img/anjuman-e-islam.png" width="750" height="175" alt="codetomake.com" title="codetomake.com"/>
+</div>
+</section>
+
+<div class="main">
+    <form id="form1" runat="server">
+    <div>
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+       </asp:ContentPlaceHolder>
+    </div>
+    </form>
+
+
+    </div>
+<footer>
+<div class="ftop">
+</div>
+<div class="fbottom">
+<small><a>FAZAL M SHIKARI</a>|<a>AKEEB M MALLIGAWAD</a></small>
+</div>
+</footer>
+</body>
+</html>
